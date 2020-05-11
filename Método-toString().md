@@ -1,7 +1,6 @@
-# toString()
 
 Una definición bastante acertada y simplificada de el uso de el método toString() es que nos permite mostrar la información completa de un objeto, es decir, el valor de sus atributos, sin necesidad de crear métodos específicos para devolver el valor de aquel atributo, haciendo uso solo de este método nos permite optimizar el código logrando un mejor control de como se quiere presentar los valores de los atributos de un objeto.
-## Características del método toString():
+#  Características del método toString():
 
 1. Todos los objetos disponen de uno.
 2. Es un miembro de la clase Object (el tipo más básico del que heredan todas las clases, lo veremos en la sesión de herencia)

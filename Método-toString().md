@@ -8,5 +8,14 @@ Una definición bastante acertada y simplificada de el uso de el método toStrin
 4. Es utilizado en general para tener una representación en texto de un objeto (es lo que utiliza System.out.print, pero también lo utilizarán por ejemplo elementos de interfaz de usuario para mostrarlo en una tabla o un cuadro combinado por ejemplo). Esto al final será una representación que tendrá significado fácil de entender para una persona.
 5. se recomienda cambiar el método toString() para cada clase que hagamos.
 
+## Bibliografía:
+
+1. Método toString para clases en Java . (2013, noviembre 25). Recuperado de https://www.discoduroderoer.es/funcion-tostring-para-clases-en-java/
+
+2. Objetos - método toString(). (s. f.). Recuperado de http://www.hijosdelspectrum.com/2018/10/objetos-metodo-tostring.html
+
+
+
+
 
 

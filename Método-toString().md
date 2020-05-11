@@ -1,12 +1,13 @@
 # toString()
 
-El método toString() nos permite mostrar la información completa de un objeto, es decir, el valor de sus atributos.
+Una definición bastante acertada y simplificada de el uso de el método toString() es que nos permite mostrar la información completa de un objeto, es decir, el valor de sus atributos, sin necesidad de crear métodos específicos para devolver el valor de aquel atributo, haciendo uso solo de este método nos permite optimizar el código logrando un mejor control de como se quiere presentar los valores de los atributos de un objeto.
+## Características del método toString():
 
-Este método también se hereda de java.lang.Object, por lo que deberemos sobrescribir este método. Esta es su definición:
+1. Todos los objetos disponen de uno.
+2. Es un miembro de la clase Object (el tipo más básico del que heredan todas las clases, lo veremos en la sesión de herencia)
+3. Siempre devuelve una String y no toma parámetros.
+4. Es utilizado en general para tener una representación en texto de un objeto (es lo que utiliza System.out.print, pero también lo utilizarán por ejemplo elementos de interfaz de usuario para mostrarlo en una tabla o un cuadro combinado por ejemplo). Esto al final será una representación que tendrá significado fácil de entender para una persona.
+5. se recomienda cambiar el método toString() para cada clase que hagamos.
 
-public String toString (){
-        String mensaje="El empleado se llama "+nombre+" "+apellido+" con "+edad+" años " +
-                "y un salario de "+salario;
-        return mensaje;
-    }
-El mensaje puede ser como nosotros queramos.
+
+
